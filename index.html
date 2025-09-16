@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <title>Food Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+  <!-- Ini Header -->
+  <div class="relative">
+    <img src="/img/salmon background.png" alt="Food Image" width="1530px">
+    <div class="absolute top-4 w-full flex justify-center">
+      <input type="text" placeholder="Order For Food" class="px-4 py-2 w-1/2 rounded-full shadow-md text-center text-sm font-bold" />
+    </div>
+    <div class="absolute top-4 right-4 flex gap-2">
+      <button class="text-white text-sm">Register</button>
+      <button class="bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold">Login</button>
+    </div>
+  </div>
+
+
+    <!-- Special Edisyen -->
+  <section class="text-center py-10">
+    <h2 class="text-xl font-semibold mb-6">Special Edisyen</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-60 px-10">
+      <div class="bg-white shadow rounded p-4">
+        <img src="/img/burger.png">
+        <button class="mt-5 bg-gray-700 text-white px-4 py-1 rounded w-full text-sm">Burger</button>
+      </div>
+
+      <div class="bg-white shadow rounded p-4">
+        <img src="/img/fresh pawn.png">
+        <button class="mt-5 bg-gray-700 text-white px-4 py-1 rounded w-full text-sm">Fresh Pawn</button>
+      </div>
+
+      <div class="bg-white shadow rounded p-4">
+        <img src="/img/lasagna.png">
+        <button class="mt-5 bg-gray-700 text-white px-4 py-1 rounded w-full text-sm">Lasagna</button>
+      </div>
+
+      <div class="bg-white shadow rounded p-4">
+       <img src="/img/mushroom risoto.png">
+        <button class="mt-5 bg-gray-700 text-white px-4 py-1 rounded w-full text-sm">Mushroom Risoto</button>
+      </div>
+    </div>
+
+
+ <!-- Ini Recomen -->
+<section class="px-6 py-12 bg-white">
+  <h2 class="text-3xl font-semibold text-center mb-10">Recomen !</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 place-items-center">
+    
+    <div class="p-6 text-center max-w-xs hover:-translate-y-1 transition-transform duration-300">
+      <img src="/img/mexican.png" alt="Mexican Appetizer" class="w-40 h-auto mx-auto mb-4 border-2 border-red-500 rounded-xl" />
+      <h3 class="text-xl font-bold mb-2">Mexican Appetizer</h3>
+      <p class="text-sm text-gray-600">Tortilla Chips With Toppins</p>
+    </div>
+
+    <div class="p-6 text-center max-w-xs hover:-translate-y-1 transition-transform duration-300">
+      <img src="/img/pork.png" alt="Pork Skewer" class="w-40 h-auto mx-auto mb-4 border-2 border-red-500 rounded-xl" />
+      <h3 class="text-xl font-bold mb-2">Pork Skewer</h3>
+      <p class="text-sm text-gray-600">Marinated in a rich blend of herbs and spices, then grilled to perfection, served with a side of zesty dipping sauce.</p>
+    </div>
+
+    <div class="p-6 text-center max-w-xs hover:-translate-y-1 transition-transform duration-300">
+      <img src="/img/fresh.png" alt="Fresh Prawn Ceviche" class="w-40 h-auto mx-auto mb-4 border-2 border-red-500 rounded-xl" />
+      <h3 class="text-xl font-bold mb-2">Fresh Prawn Ceviche</h3>
+      <p class="text-sm text-gray-600">Shrimp marinated in zesty lime juice, mixed with crisp onions, tomatoes, and cilantro</p>
+    </div>
+
+    <div class="p-6 text-center max-w-xs hover:-translate-y-1 transition-transform duration-300">
+      <img src="/img/chickenburger.png" alt="Chicken Burger" class="w-40 h-auto mx-auto mb-4 border-2 border-red-500 rounded-xl" />
+      <h3 class="text-xl font-bold mb-2">Chicken Burger</h3>
+      <p class="text-sm text-gray-600">Tender grilled chicken breast, topped with crisp lettuce, ripe tomato, and creamy mayo, all nestled between a soft, toasted bun.</p>
+    </div>
+
+    <div class="p-6 text-center max-w-xs hover:-translate-y-1 transition-transform duration-300">
+      <img src="/img/risoto.png" alt="Mushroom Risotto" class="w-40 h-auto mx-auto mb-4 border-2 border-red-500 rounded-xl" />
+      <h3 class="text-xl font-bold mb-2">Mushroom Risotto</h3>
+      <p class="text-sm text-gray-600">Creamy mushroom risotto, cooked to perfection with arborio rice, wild mushrooms, Parmesan cheese, and white wine.</p>
+    </div>
+
+    <div class="p-6 text-center max-w-xs hover:-translate-y-1 transition-transform duration-300">
+      <img src="/img/Snacks_2 (2).png" alt="Broccoli Lasagna" class="w-40 h-auto mx-auto mb-4 border-2 border-red-500 rounded-xl" />
+      <h3 class="text-xl font-bold mb-2">Broccoli Lasagna</h3>
+      <p class="text-sm text-gray-600">Tender broccoli florets, creamy ricotta cheese, savory marinara sauce, and topped with melted mozzarella.</p>
+    </div>
+
+  </div>
+</section>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fixed Footer</title>
+  <style>
+    html, body {
+      /* Menghilangkan margin dan padding default browser agar layout lebih bersih. */
+      /*height: 100% memastikan tinggi dari <html> dan <body> memenuhi seluruh tinggi layar.*/
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      
+    }
+
+   
+    body {
+      display: flex;
+       /* Membuat <body> jadi flex container dengan arah kolom (dari atas ke bawah). */
+      flex-direction: column;
+      /*Ini berguna agar kita bisa menempatkan footer di bawah secara otomatis. */
+    }
+
+    .content {
+      flex: 1;
+      /* bagian ini akan mengisi ruang kosong yang tersedia, sehingga footer terdorong kebawah */
+    }
+
+    .footer {
+      background-color: #881818;
+      padding: 70px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* untuk membuat isi footer berada di tengah (horizontal dan vertikal*/
+    }
+
+    .footer .app-buttons {
+      /* mngatur logo gugel play dan appstore agar bersebelahan dengan jarak 40px*/
+      display: flex;
+      gap: 40px;
+    }
+
+    .footer .app-buttons img {
+      /* gambar tombol dibuat setinggi 60px, cursor pointer artinya ketika disentuh atau diarahkan kursos berubah seperti tombol*/
+      height: 60px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="content">
+    <!-- Ini adalah tempat untuk menaruh konten utama website. Bisa diisi teks, gambar, dll.-->
+  </div>
+<!--Gambar digunakan sebagai tombolnya, dan target="_blank" artinya link dibuka di tab baru.-->
+  <footer class="footer">
+    <div class="app-buttons">
+      <a href="https://play.google.com/store" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+      </a>
+      <a href="https://www.apple.com/app-store/" target="_blank">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
